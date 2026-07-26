@@ -102,13 +102,13 @@ Prompt Engineering tasks completed during internship.
 ## 🌐 Connect with Me
 
 LinkedIn:
-(Add your LinkedIn URL)
+www.linkedin.com/in/yasaswini-toleti-86a12837b
 
 GitHub:
 https://github.com/yasaswini-toleti
 
 Email:
-(Your Email)
+yasaswinitoleti04@gmail.com
 
 ---
 ⭐ Thanks for visiting my profile!
